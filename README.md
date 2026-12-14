@@ -50,6 +50,13 @@
 <a href="https://github.com/wolfiejustfine/black-sea-eco-site">black-sea-eco-site</a>
 </td>
 </tr>
+<tr>
+<td colspan="2">
+<a href="https://shanstuapse.vercel.app/"><img src="assets/shans.svg" width="100%" alt="Шанс на жизнь · Помощь животным в Туапсе"></a>
+<p><strong><a href="https://shanstuapse.vercel.app/">Шанс на жизнь</a></strong><br>
+Сервис АНО «Шанс на жизнь» в Туапсе. Если животному нужна помощь, укажите, где вы его видели, и приложите фотографии.</p>
+</td>
+</tr>
 </table>
 
 ## Ещё игры

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="name">
+<title id="name">Шанс на жизнь · Помощь животным в Туапсе</title>
+<defs>
+<clipPath id="frame"><rect width="1200" height="360" rx="22"/></clipPath>
+<linearGradient id="forest" x1="0" x2="1" y2=".6"><stop stop-color="#053735"/><stop offset="1" stop-color="#067359"/></linearGradient>
+<linearGradient id="fur" x2=".28" y2="1"><stop stop-color="#ffce83"/><stop offset="1" stop-color="#e9964e"/></linearGradient>
+<path id="spark" d="M0-15Q1-2 12 0Q1 2 0 15Q-2 1-12 0Q-2-2 0-15Z" fill="#ffeaab"/>
+<g id="paw" fill="#a2e8c6">
+<ellipse cx="-15" cy="-3" rx="5.6" ry="7.5" transform="rotate(-25 -15 -3)"/>
+<ellipse cx="-6" cy="-14" rx="5.6" ry="8" transform="rotate(-8 -6 -14)"/>
+<ellipse cx="7" cy="-14" rx="5.6" ry="8" transform="rotate(12 7 -14)"/>
+<ellipse cx="16" cy="-3" rx="5.6" ry="7.5" transform="rotate(26 16 -3)"/>
+<path d="M-12 5Q0-12 12 5C24 20 9 21 3 18Q0 17-4 18C-17 23-22 14-12 5"/>
+</g>
+<g id="eye"><ellipse ry="17" rx="13" fill="#2b2226"/><circle cx="4" cy="-6" r="5" fill="#fffdf3"/><circle cx="-4" cy="7" r="2" fill="#f3c798"/></g>
+<g id="leaf" fill="#0c423f"><path d="M0 0Q-96-4-103-102Q-19-99 0 0"/><path d="M0 0Q-29-47-75-79" fill="none" stroke="#358c70" stroke-width="3"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<path d="M0 0h1200v360H0z" fill="url(#forest)"/>
+<circle cx="929" cy="281" r="270" fill="#319779"/>
+<circle cx="929" cy="281" r="232" fill="#82d8ae"/>
+<circle cx="929" cy="281" r="285" fill="none" stroke="#83d7a4" stroke-width="2" stroke-dasharray="3 11"/>
+<path d="M0 326Q123 276 260 316T520 321T765 325V360H0Z" fill="#0b574b"/>
+<path d="M0 338Q129 312 226 342T500 343T770 336" stroke="#33836a" stroke-width="3" fill="none"/>
+<use href="#paw" transform="translate(78 78) rotate(-17) scale(1.05)"/>
+<g font-family="Arial, Helvetica,sans-serif">
+<text x="121" y="88" font-weight="bold" font-size="29" letter-spacing="6" fill="#a2e8c6">ТУАПСЕ</text>
+<text x="49" y="193" font-size="84" font-weight="bold" letter-spacing="-3" textLength="578" lengthAdjust="spacingAndGlyphs" fill="#fff6de">Шанс на жизнь</text>
+<text x="55" y="256" font-size="42" fill="#effce8">Помощь животным</text>
+</g>
+<use href="#spark" x="577" y="86"/><use href="#spark" x="682" y="56"/><use href="#spark" x="1151" y="78"/>
+<use href="#spark" transform="translate(639 250) scale(.8)"/>
+<use href="#leaf" transform="translate(746 368) rotate(9)"/>
+<use href="#leaf" transform="translate(720 370) rotate(-25)"/>
+<use href="#leaf" transform="translate(1140 366) scale(-1 1) rotate(29)"/>
+<use href="#leaf" transform="translate(1147 350) scale(-1 1) rotate(-4)"/>
+<!-- The dog -->
+<path fill="url(#fur)" d="M679 375Q703 264 778 242L896 234Q958 238 991 375Z"/>
+<path fill="#fff0cb" d="M743 367Q756 296 849 272Q915 277 926 367Z"/>
+<g transform="rotate(-7 838 180)">
+<path fill="#cf483f" d="M730 234Q797 282 934 229L918 282Q833 320 747 282Z"/>
+<circle cx="830" cy="301" r="21" fill="#f5a237" stroke="#ffd889" stroke-width="5"/>
+<path fill="#ffefb2" d="M830 313C803 292 828 284 830 296C834 284 858 292 830 313"/>
+<path d="M728 228Q691 201 710 138Q722 71 799 61C883 47 954 83 953 177C953 229 924 275 844 278Q764 280 728 228" fill="url(#fur)"/>
+<path d="M762 80C703 76 682 122 678 177Q675 253 711 238C740 229 733 154 774 106Q793 82 762 80" fill="#4a3030"/>
+<path d="M894 80C945 74 990 129 983 211Q973 254 953 230C929 210 930 126 891 98Q881 83 894 80" fill="#4a3030"/>
+<path d="M687 184Q694 110 750 90Q697 131 687 184M927 99Q976 133 974 193Q970 140 927 99" fill="#734334"/>
+<path d="M828 99C812 106 829 156 793 184Q749 219 777 251Q802 282 855 277C920 275 923 208 886 190C849 174 851 93 828 99" fill="#ffefcb"/>
+<use href="#eye" x="782" y="155"/><use href="#eye" x="883" y="155"/>
+<g fill="none" stroke="#733f2e" stroke-linecap="round" stroke-width="7">
+<path d="M765 129q11-9 22-6M875 124q14-3 23 7"/>
+</g>
+<path d="M798 221Q834 238 866 219C867 261 811 270 798 221" fill="#3c2125"/>
+<path d="M816 241Q834 236 850 241L849 260C848 285 819 284 817 262Z" fill="#fc786c"/>
+<path d="M833 244v15" stroke="#d95052" stroke-width="3" stroke-linecap="round"/>
+<path d="M829 211C808 199 796 181 825 179C868 174 865 193 840 210Q835 214 829 211" fill="#302329"/>
+<ellipse cx="824" cy="186" rx="8" ry="3" fill="#795449"/>
+<path fill="none" stroke="#302329" stroke-width="5" stroke-linecap="round" d="M834 209v8Q817 239 795 218M834 217Q852 237 872 216"/>
+<g fill="#c88a5a"><circle cx="797" cy="202" r="3"/><circle cx="788" cy="211" r="2.5"/><circle cx="803" cy="212" r="2.4"/><circle cx="872" cy="202" r="3"/><circle cx="881" cy="211" r="2.5"/><circle cx="864" cy="212" r="2.4"/></g>
+</g>
+<!-- The cat -->
+<path fill="#fffbeb" d="M942 366Q947 286 1005 275L1084 278Q1137 307 1139 369"/>
+<g transform="rotate(7 1041 218)">
+<path fill="#2b8a7b" d="M967 276L1113 279 1108 311Q1046 333 972 309Z"/>
+<circle cx="1039" cy="322" r="13" fill="#ffc456" stroke="#f8a437" stroke-width="3"/>
+<path fill="#fffbeb" d="M947 220Q922 144 936 123Q946 109 1006 150Q1043 140 1088 151Q1133 110 1153 119Q1164 127 1145 219C1169 328 913 336 947 220"/>
+<path d="M937 123Q947 110 1006 150Q1022 169 997 186Q960 196 947 220Q922 143 937 123M1088 151Q1137 107 1153 119Q1164 132 1145 219C1128 193 1085 190 1088 151" fill="#ed995b"/>
+<path d="M946 137Q940 154 951 181L977 157ZM1142 133Q1146 146 1135 181L1113 159Z" fill="#eb8076"/>
+<path d="M1039 146l7 23 8-24M1017 148l10 15-1-17M1063 146l1 17 10-14" fill="#e7ae74"/>
+<path fill="none" stroke="#302329" stroke-width="7" stroke-linecap="round" d="M984 219q14-22 30-3M1076 216q14-20 30 1"/>
+<g fill="#ffbfaa"><ellipse cx="990" cy="234" rx="15" ry="6"/><ellipse cx="1100" cy="234" rx="15" ry="6"/></g>
+<path d="M1037 232Q1045 229 1053 232L1046 241Q1043 241 1037 232" fill="#c35a52"/>
+<path d="M1045 241q-12 18-22 4M1045 241q12 18 22 4" fill="none" stroke="#302329" stroke-width="4" stroke-linecap="round"/>
+<path d="M978 235l-51-7m54 17-49 10m175-22 51-11m-49 22 48 10" fill="none" stroke="#593c33" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<path d="M996 119C958 96 942 74 957 60Q975 44 993 68Q1011 40 1031 58C1050 76 1019 106 996 119Z" fill="#ef514d" stroke="#ffedc8" stroke-width="5"/>
+<path d="M966 77q-1-10 9-11" stroke="#ffaf94" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g></svg>
