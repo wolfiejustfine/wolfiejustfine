@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">Магнитная сортировка · Головоломка на 12 уровней</title>
+<defs>
+<clipPath id="frame"><rect width="1200" height="360" rx="22"/></clipPath>
+<radialGradient id="sky" cx=".78" cy=".65" r=".86">
+<stop stop-color="#deffff"/><stop offset=".35" stop-color="#66d8ff"/><stop offset=".78" stop-color="#476bfa"/><stop offset="1" stop-color="#5936c3"/></radialGradient>
+<linearGradient id="gum" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset=".32" stop-color="#fcefff"/><stop offset=".75" stop-color="#e4b7f9"/><stop offset="1" stop-color="#8f84f9"/></linearGradient>
+<linearGradient id="mint" x1="0" x2="1" y2=".6"><stop stop-color="#83ffe5"/><stop offset=".4" stop-color="#13dec9"/><stop offset=".85" stop-color="#02afa9"/><stop offset="1" stop-color="#007892"/></linearGradient>
+<linearGradient id="metal" x2=".85" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#f1f8ff"/><stop offset="1" stop-color="#b5abfc"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fffda9"/><stop offset=".48" stop-color="#ffe76c"/><stop offset="1" stop-color="#ffae30"/></linearGradient>
+<radialGradient id="t" cx=".34" cy=".2" r=".8"><stop offset="0" stop-color="#dbfff7"/><stop offset="0.4" stop-color="#3bffdf"/><stop offset="0.82" stop-color="#00c5b9"/><stop offset="1" stop-color="#05838e"/></radialGradient>
+<radialGradient id="r" cx=".34" cy=".2" r=".8"><stop offset="0" stop-color="#ffd2cc"/><stop offset="0.4" stop-color="#ff6a78"/><stop offset="0.82" stop-color="#ff274a"/><stop offset="1" stop-color="#c10c4c"/></radialGradient>
+<radialGradient id="v" cx=".34" cy=".2" r=".8"><stop offset="0" stop-color="#fad3ff"/><stop offset="0.4" stop-color="#ce71ff"/><stop offset="0.82" stop-color="#9d35ed"/><stop offset="1" stop-color="#7411c8"/></radialGradient>
+<radialGradient id="y" cx=".34" cy=".2" r=".8"><stop offset="0" stop-color="#fffbc1"/><stop offset="0.4" stop-color="#ffec43"/><stop offset="0.82" stop-color="#ffbd05"/><stop offset="1" stop-color="#f18800"/></radialGradient>
+<g id="turquoise">
+<circle r="52" cy="5" fill="#43278d" opacity=".23"/>
+<circle r="50" cy="2" fill="#007a95"/>
+<circle r="48" fill="url(#t)" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M-39-5Q-35-38-3-39Q-27-30-39-5" fill="#fff" opacity=".75"/>
+<ellipse cx="-21" cy="-29" rx="11" ry="4" transform="rotate(-34 -21 -29)" fill="#fff" opacity=".75"/>
+<path d="M-25 34Q7 49 34 22Q14 54-25 34" fill="#fff" opacity=".4"/>
+<g fill="none" stroke="#2f1754" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><circle r="19"/></g>
+</g>
+<g id="pink">
+<circle r="52" cy="5" fill="#43278d" opacity=".23"/>
+<circle r="50" cy="2" fill="#ba1846"/>
+<circle r="48" fill="url(#r)" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M-39-5Q-35-38-3-39Q-27-30-39-5" fill="#fff" opacity=".75"/>
+<ellipse cx="-21" cy="-29" rx="11" ry="4" transform="rotate(-34 -21 -29)" fill="#fff" opacity=".75"/>
+<path d="M-25 34Q7 49 34 22Q14 54-25 34" fill="#fff" opacity=".4"/>
+<g fill="none" stroke="#2f1754" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0-23 23 16H-23Z"/></g>
+</g>
+<g id="purple">
+<circle r="52" cy="5" fill="#43278d" opacity=".23"/>
+<circle r="50" cy="2" fill="#75119d"/>
+<circle r="48" fill="url(#v)" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M-39-5Q-35-38-3-39Q-27-30-39-5" fill="#fff" opacity=".75"/>
+<ellipse cx="-21" cy="-29" rx="11" ry="4" transform="rotate(-34 -21 -29)" fill="#fff" opacity=".75"/>
+<path d="M-25 34Q7 49 34 22Q14 54-25 34" fill="#fff" opacity=".4"/>
+<g fill="none" stroke="#2f1754" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-17" width="34" height="34"/></g>
+</g>
+<g id="yellow">
+<circle r="52" cy="5" fill="#43278d" opacity=".23"/>
+<circle r="50" cy="2" fill="#e77a14"/>
+<circle r="48" fill="url(#y)" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M-39-5Q-35-38-3-39Q-27-30-39-5" fill="#fff" opacity=".75"/>
+<ellipse cx="-21" cy="-29" rx="11" ry="4" transform="rotate(-34 -21 -29)" fill="#fff" opacity=".75"/>
+<path d="M-25 34Q7 49 34 22Q14 54-25 34" fill="#fff" opacity=".4"/>
+<g fill="none" stroke="#2f1754" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-17" width="34" height="34"/></g>
+</g>
+<path id="star" d="M0-23Q2-2 17 0Q2 2 0 23Q-2 2-17 0Q-2-2 0-23Z" fill="#fffee6"/>
+<path id="cloud" d="M0 104Q-9 49 47 53Q47 15 83 21C105-28 181-17 181 34Q216 21 225 60Q277 53 280 108Z" fill="url(#gum)"/>
+<path id="mag" d="M-86-52V20C-86 130 86 130 86 20V-52" fill="none"/>
+<g id="letters" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="82" letter-spacing="-2.5">
+<text x="0" y="0" textLength="568" lengthAdjust="spacingAndGlyphs">МАГНИТНАЯ</text>
+<text x="0" y="89" textLength="620" lengthAdjust="spacingAndGlyphs">СОРТИРОВКА</text>
+</g>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H1200V360H0Z"/>
+<path fill="#fff" opacity=".09" d="M926 181L497 0H157ZM926 181L1200 20V-7H1145ZM926 181L1200 311V360H1161ZM926 181L480 360H130ZM926 181L828 0H734ZM926 181L1200 129V182Z"/>
+<use href="#cloud" transform="translate(-124 290) scale(1.09)"/>
+<use href="#cloud" transform="translate(63 338) scale(.72)"/>
+<use href="#cloud" transform="translate(405 321) scale(1.17)"/>
+<use href="#cloud" transform="translate(640 309) scale(1.03)"/>
+<use href="#cloud" transform="translate(1010 270)"/>
+<use href="#cloud" transform="translate(1085 -8) scale(.88 -.8) rotate(180 140 0)" opacity=".68"/>
+<use href="#star" x="669" y="94"/><use href="#star" x="1071" y="184"/><use href="#star" x="791" y="293"/>
+<use href="#star" transform="translate(546 290) scale(.58)"/><use href="#star" transform="translate(37 115) scale(.52)"/>
+<g transform="translate(57 147) rotate(-3)" stroke-linejoin="round">
+<use href="#letters" y="10" stroke="#392069" stroke-width="13" fill="#392069"/>
+<use href="#letters" y="5" stroke="#972585" stroke-width="11" fill="#972585"/>
+<use href="#letters" stroke="#4a2d8d" stroke-width="9"/>
+<text font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="82" letter-spacing="-2.5" stroke="#fff" stroke-width="2.5" fill="#fff" textLength="568" lengthAdjust="spacingAndGlyphs">МАГНИТНАЯ</text>
+<text y="89" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="82" letter-spacing="-2.5" stroke="#ffe46c" stroke-width="2.5" fill="url(#gold)" textLength="620" lengthAdjust="spacingAndGlyphs">СОРТИРОВКА</text>
+</g>
+<rect x="61" y="267" width="440" height="50" rx="25" fill="#28195c" opacity=".83"/>
+<text x="281" y="300" fill="#fff" font-size="24" letter-spacing="2" font-family="Arial, Helvetica,sans-serif" text-anchor="middle" font-weight="bold" textLength="389" lengthAdjust="spacingAndGlyphs">ГОЛОВОЛОМКА · 12 УРОВНЕЙ</text>
+<g transform="translate(923 191) rotate(15)">
+<use href="#mag" y="9" stroke="#362571" stroke-width="70" opacity=".38"/>
+<use href="#mag" stroke="#573592" stroke-width="68"/>
+<use href="#mag" stroke="url(#mint)" stroke-width="57"/>
+<path d="M-104-32V23Q-103 108-21 118" fill="none" stroke="#a9fff1" stroke-width="6" stroke-linecap="round"/>
+<g fill="url(#metal)" stroke="#8672c3" stroke-width="4">
+<rect x="-117" y="-102" width="62" height="58" rx="10"/><rect x="55" y="-102" width="62" height="58" rx="10"/>
+</g>
+<path d="M-109-78v-11q0-5 5-5h19M64-78v-11q0-5 5-5h19" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke="#fffbaf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M820 45l16 5-13 12 16 6M836 23l10 7M994 45l-10 19 18-3-8 22M1030 91l-14 6"/>
+</g>
+<use href="#turquoise" transform="translate(761 80) rotate(-17) scale(1.01)"/>
+<use href="#pink" transform="translate(918 54) rotate(12) scale(.89)"/>
+<use href="#purple" transform="translate(749 245) rotate(-12) scale(1.09)"/>
+<use href="#yellow" transform="translate(1124 124) rotate(24) scale(1.12)"/>
+<use href="#pink" transform="translate(1051 310) rotate(-17) scale(.7)"/>
+<use href="#star" transform="translate(1095 277) scale(.65)"/>
+</g></svg>

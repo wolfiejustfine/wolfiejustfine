@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">Николаевск-на-Амуре · Советские годы · 1918–1991</title>
+<defs>
+<clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath>
+<linearGradient id="sky" x2=".95" y2=".24"><stop stop-color="#f8efd9"/><stop offset=".62" stop-color="#f7eed8"/><stop offset="1" stop-color="#a8d1d2"/></linearGradient>
+<linearGradient id="river" x2="0" y2="1"><stop stop-color="#6cabb5"/><stop offset="1" stop-color="#245a73"/></linearGradient>
+<path id="fir" d="M0 0v-47L-5-32H-3L-9-21H-6L-11-12H-8L-14-2H12L6-12H10L5-21H8L2-32H5L0-47" fill="#285869"/>
+<g id="crane" stroke-linejoin="round" stroke="#234557">
+<path d="M0 0L10-86 21 0M5-39l13 24M17-39L3-15M5-39h12L7-63l6-12" fill="none" stroke-width="4"/>
+<path d="M-9-76h43v9H-9zM3-88h19v12H3zM29-82h9v12h-9z" fill="#234557"/>
+<path d="M11-84l-69-62-12-3 69 70zM-58-146l-1 48M-60-146l83 54 12 16M14-86v-15l-55-27" fill="none" stroke-width="2.4"/>
+<path d="M-60-98q-7 8 3 8" stroke-width="2" fill="none"/>
+</g>
+</defs>
+<g clip-path="url(#frame)">
+<path d="M0 0H1200V360H0Z" fill="url(#sky)"/>
+<circle cx="949" cy="127" r="95" fill="#cf4831"/>
+<path d="M779 91l108-5 37 4zM991 68l90-6 68 6zM690 115l74-7 116 6zM922 105l104-5 94 7z" fill="#f3e7d0"/>
+<path fill="#749e9f" d="M586 225l69-28 33-4 93-48 21 1 43-14 40 14 28 1 60 22 107-57 43 2 50-37 27 3v166H580Z"/>
+<path fill="#4a7e8d" d="M623 238l138-45 38 1 45-16 32 6 76-5 109-36 33 4 78-36 28 6v134Z"/>
+<path fill="#285869" d="M0 230h974l59-28 20-5 49-11 38 7 31-20 29-8v85H0z"/>
+<use href="#fir" transform="translate(539 234) scale(0.40)"/><use href="#fir" transform="translate(553 234) scale(0.38)"/><use href="#fir" transform="translate(567 234) scale(0.44)"/><use href="#fir" transform="translate(581 234) scale(0.35)"/><use href="#fir" transform="translate(595 234) scale(0.47)"/><use href="#fir" transform="translate(609 234) scale(0.31)"/><use href="#fir" transform="translate(623 234) scale(0.50)"/><use href="#fir" transform="translate(637 234) scale(0.28)"/><use href="#fir" transform="translate(651 234) scale(0.53)"/><use href="#fir" transform="translate(665 234) scale(0.26)"/><use href="#fir" transform="translate(679 234) scale(0.55)"/><use href="#fir" transform="translate(693 234) scale(0.24)"/><use href="#fir" transform="translate(707 234) scale(0.57)"/><use href="#fir" transform="translate(721 234) scale(0.22)"/><use href="#fir" transform="translate(735 234) scale(0.58)"/><use href="#fir" transform="translate(749 234) scale(0.21)"/><use href="#fir" transform="translate(763 234) scale(0.59)"/><use href="#fir" transform="translate(777 234) scale(0.21)"/><use href="#fir" transform="translate(791 234) scale(0.59)"/><use href="#fir" transform="translate(805 234) scale(0.21)"/><use href="#fir" transform="translate(819 234) scale(0.58)"/><use href="#fir" transform="translate(833 234) scale(0.22)"/><use href="#fir" transform="translate(847 234) scale(0.57)"/><use href="#fir" transform="translate(861 234) scale(0.24)"/><use href="#fir" transform="translate(875 234) scale(0.55)"/><use href="#fir" transform="translate(889 234) scale(0.26)"/><use href="#fir" transform="translate(903 234) scale(0.53)"/><use href="#fir" transform="translate(917 234) scale(0.29)"/><use href="#fir" transform="translate(931 234) scale(0.50)"/><use href="#fir" transform="translate(945 234) scale(0.32)"/><use href="#fir" transform="translate(959 234) scale(0.47)"/><use href="#fir" transform="translate(973 234) scale(0.35)"/><use href="#fir" transform="translate(987 234) scale(0.43)"/><use href="#fir" transform="translate(1001 234) scale(0.39)"/><use href="#fir" transform="translate(1015 234) scale(0.40)"/><use href="#fir" transform="translate(1029 234) scale(0.42)"/><use href="#fir" transform="translate(1043 234) scale(0.36)"/><use href="#fir" transform="translate(1057 234) scale(0.46)"/><use href="#fir" transform="translate(1071 234) scale(0.33)"/><use href="#fir" transform="translate(1085 234) scale(0.49)"/><use href="#fir" transform="translate(1099 231) scale(0.30)"/><use href="#fir" transform="translate(1113 228) scale(0.52)"/><use href="#fir" transform="translate(1127 225) scale(0.67)"/><use href="#fir" transform="translate(1141 222) scale(0.94)"/><use href="#fir" transform="translate(1155 219) scale(0.65)"/><use href="#fir" transform="translate(1169 216) scale(0.96)"/><use href="#fir" transform="translate(1183 213) scale(0.63)"/><use href="#fir" transform="translate(1197 210) scale(0.98)"/><use href="#fir" transform="translate(1211 207) scale(0.62)"/><use href="#fir" transform="translate(1225 204) scale(0.99)"/>
+<path fill="#e1dec6" d="M914 235v-22h20v-28h29v19h36v-14h14v11h23v34z"/>
+<path fill="#204555" d="M927 189l21-12 21 12zM967 207l22-12 16 12zM1042 218h70v-20l36-19 52 15v55h-158z"/>
+<path d="M1009 212h21M939 195h20M939 201h20M1123 207h59" stroke="#527c7e" stroke-width="4" stroke-dasharray="6 4"/>
+<use href="#crane" transform="translate(1049 228) scale(.71)"/><use href="#crane" transform="translate(1126 204) scale(1.09)"/>
+<g fill="#203c4d">
+<path d="M704 61q17-2 26 6 15-15 33-11-21 2-32 19-9-11-27-14zM780 43q12-2 18 2 8-10 21-10-13 3-20 16-6-7-19-8zM799 86q13-3 20 2 7-11 21-9-11 0-19 15-9-7-22-8z"/>
+</g>
+<path d="M0 243H1200V360H0Z" fill="url(#river)"/>
+<path d="M22 263h19l-16 3z M311 265h48l-16 3z M600 267h77l-16 3z M889 269h26l-16 3z M28 271h55l-16 3z M317 273h84l-16 3z M606 275h33l-16 3z M895 277h62l-16 3z M34 279h91l-16 3z M323 281h40l-16 3z M612 283h69l-16 3z M901 285h98l-16 3z M40 287h47l-16 3z M329 289h76l-16 3z M618 291h25l-16 3z M907 293h54l-16 3z M46 295h83l-16 3z M335 297h32l-16 3z M624 299h61l-16 3z M913 301h90l-16 3z M52 303h39l-16 3z M341 305h68l-16 3z M630 307h97l-16 3z M919 309h46l-16 3z M58 311h75l-16 3z M347 313h24l-16 3z M636 315h53l-16 3z M925 317h82l-16 3z M64 319h31l-16 3z M353 321h60l-16 3z M642 323h89l-16 3z M931 325h38l-16 3z M70 327h67l-16 3z M359 329h96l-16 3z M648 331h45l-16 3z M937 333h74l-16 3z M76 335h23l-16 3z M365 337h52l-16 3z M654 339h81l-16 3z M943 341h30l-16 3z M82 343h59l-16 3z M371 345h88l-16 3z M660 347h37l-16 3z M949 349h66l-16 3z M88 351h95l-16 3z M377 353h44l-16 3z M666 355h73l-16 3z M955 357h22l-16 3z M94 264h51l-16 3z M383 266h80l-16 3z M672 268h29l-16 3z M961 270h58l-16 3z M100 272h87l-16 3z M389 274h36l-16 3z M678 276h65l-16 3z M967 278h94l-16 3z M106 280h43l-16 3z M395 282h72l-16 3z M684 284h21l-16 3z M973 286h50l-16 3z M112 288h79l-16 3z M401 290h28l-16 3z M690 292h57l-16 3z M979 294h86l-16 3z M118 296h35l-16 3z M407 298h64l-16 3z" fill="#b3d4c6" opacity=".77"/>
+<path fill="#f1ddac" d="M840 244h315l-98 8H864zM900 298h127l-12 5H930zM872 312l142-3-31 6H856zM956 320h78l-18 5h-49zM901 337h89l-70 5z"/>
+<path fill="#1e465b" d="M0 278l62-2 89 9 31-6 152 6 27 9-133 4-23-4-131 6-74-7zM0 312l123-7 76 8 193 2 57 9-137 4-111-6-201 11zM0 344l145-10 280 10 54-7 106 9-84 14H0z"/>
+<path fill="#e6d5aa" d="M513 272h169l-30 6-81-2zM354 311h257l-25 5-104 1zM715 294h139l-62 7-103-3z"/>
+<g>
+<path d="M850 160q16-14 37-12 15-11 38-7 25-16 50-11 18 1 59-10l-17 11-68 14-50 13-38 10z" fill="#193b4a" opacity=".66"/>
+<path d="M851 162h20l-7 44h-23z" fill="#142f43"/>
+<path d="M849 172h21l-2 12h-21z" fill="#c4472f"/>
+<path d="M726 235h215v-28h-49v-13h-69v-18h-62v32h-35z" fill="#f8eaca"/>
+<path d="M751 176h80m-81 17h151m-181 14h229" stroke="#163648" stroke-width="5"/>
+<path d="M763 184h53M767 200h49M840 200h47" stroke="#246078" stroke-width="7" stroke-dasharray="9 5"/>
+<g fill="#173a4a"><rect x="762" y="214" width="9" height="10" rx="1"/><rect x="777" y="214" width="9" height="10" rx="1"/><rect x="792" y="214" width="9" height="10" rx="1"/><rect x="807" y="214" width="9" height="10" rx="1"/><rect x="822" y="214" width="9" height="10" rx="1"/><rect x="837" y="214" width="9" height="10" rx="1"/><rect x="852" y="214" width="9" height="10" rx="1"/><rect x="867" y="214" width="9" height="10" rx="1"/><rect x="882" y="214" width="9" height="10" rx="1"/><rect x="897" y="214" width="9" height="10" rx="1"/><rect x="912" y="214" width="9" height="10" rx="1"/></g>
+<path d="M746 235v-56m87 56v-42m91 42v-26m-200 28v-11h-45v11m260-2v-11h34v11" fill="none" stroke="#163648" stroke-width="2.5"/>
+<path d="M773 175v-43m-74 99v-87m0 7 63 58m-63-53-49 74m278-23v-44l40 68" stroke="#183848" fill="none" stroke-width="2.6"/>
+<path d="M773 133q13-6 31-2l-7 4 10 4q-18-3-34 4z" fill="#cf3e27"/>
+<path d="M630 223q75 13 193 12h155l-24 34-279 5z" fill="#143248"/>
+<path d="M651 246l52 6 268-3-10 12-295 3z" fill="#bf4937"/>
+<path d="M694 244h241" stroke="#fcdfb0" stroke-dasharray="4 11" stroke-width="4"/>
+<path d="M600 271l43-3-13-10 55 10 18-3 61 10 175-7 61-9-12 6 62 8-125 2-201 5z" fill="#f8edd3"/>
+<path d="M684 283l167-3 120 2-47 4-233 3z" fill="#193d54"/>
+</g>
+<path fill="#f8efd9" d="M0 201h576l-16 34-85 10-120-7-161 8-194-5z"/>
+<g fill="#172f42" font-family="Georgia, 'Times New Roman', serif">
+<path fill="#b6382a" d="M47 36h41v6H47z"/>
+<text x="103" y="47" fill="#285b6f" font-family="Arial, Helvetica,sans-serif" font-size="21" font-weight="bold" letter-spacing="4">ИНТЕРАКТИВНАЯ ЛЕТОПИСЬ</text>
+<text x="42" y="118" font-size="64" font-weight="bold" letter-spacing="-2" textLength="704" lengthAdjust="spacingAndGlyphs">Николаевск-на-Амуре</text>
+<text x="43" y="174" font-size="49" font-weight="bold" letter-spacing="-.8">Советские годы</text>
+<text x="46" y="225" font-family="Georgia,serif" font-size="42" font-weight="bold" fill="#b6382a" letter-spacing="2">1918 — 1991</text>
+</g>
+</g></svg>

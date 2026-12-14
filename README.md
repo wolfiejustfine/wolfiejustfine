@@ -54,8 +54,11 @@
 
 ## Ещё игры
 
-- **[Магнитная сортировка](https://wolfiejustfine.github.io/magnetic-sort/)** · [magnetic-sort](https://github.com/wolfiejustfine/magnetic-sort)<br>
-  Собирайте по четыре конфеты одного цвета, чтобы очистить поле.
+[![Магнитная сортировка](assets/magnetic-sort.svg)](https://wolfiejustfine.github.io/magnetic-sort/)
+
+**[Играть в браузере](https://wolfiejustfine.github.io/magnetic-sort/)** · [magnetic-sort](https://github.com/wolfiejustfine/magnetic-sort)<br>
+Собирайте по четыре конфеты одного цвета и открывайте банки с замками.
+
 - **[Scribble Sprint](https://wolfiejustfine.github.io/scribble-sprint/)** · [scribble-sprint](https://github.com/wolfiejustfine/scribble-sprint)<br>
   Перепрыгивайте через препятствия и ловите звёзды для защиты.
 - **[Kaboom Pow!](https://wolfiejustfine.github.io/kaboom-pow/)** · [kaboom-pow](https://github.com/wolfiejustfine/kaboom-pow)<br>
@@ -65,8 +68,11 @@
 
 ## История и эксперименты
 
-- **[Николаевск-на-Амуре](https://wolfiejustfine.github.io/nikolaevsk-sovet/)** · [nikolaevsk-sovet](https://github.com/wolfiejustfine/nikolaevsk-sovet)<br>
-  Интерактивная летопись города и района с 1918 по 1991 год. События, карты и викторины.
+[![Николаевск-на-Амуре](assets/nikolaevsk-sovet.svg)](https://wolfiejustfine.github.io/nikolaevsk-sovet/)
+
+**[Открыть летопись](https://wolfiejustfine.github.io/nikolaevsk-sovet/)** · [nikolaevsk-sovet](https://github.com/wolfiejustfine/nikolaevsk-sovet)<br>
+История города и района с 1918 по 1991 год. Выберите год, изучите карту или проверьте себя в викторине.
+
 - **[Базовый код человека](https://github.com/wolfiejustfine/numero-bot)** · `numero-bot`<br>
   Прототип развлекательного чат-бота на Python.
 
