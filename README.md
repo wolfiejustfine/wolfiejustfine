@@ -10,10 +10,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wolfiejustfine.github.io/anapa-world/"><img src="assets/anapa.jpg" width="100%" alt="Маяк и набережная Высокого берега"></a>
-<p><strong><a href="https://wolfiejustfine.github.io/anapa-world/">ANAPA WORLD</a></strong><br>
-От маяка до Анапки пешком и на велосипеде.</p>
-<a href="https://github.com/wolfiejustfine/anapa-world">anapa-world</a>
+<a href="https://wolfiejustfine.github.io/anapa-world/history/"><img src="https://raw.githubusercontent.com/wolfiejustfine/anapa-world/main/history/anapa-history-banner.jpg" width="100%" alt="Живая Анапа · 1892–1991. Маяк на Высоком берегу в лучах заката"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/anapa-world/history/">Живая Анапа · 1892–1991</a></strong><br>
+Выберите год на 3D-карте и посмотрите, как менялся город.</p>
+<a href="https://wolfiejustfine.github.io/anapa-world/history/#view=launch.0">На катере в Джемете</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-world/tree/main/history">Исходники</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://wolfiejustfine.github.io/vladikavkaz-mira/"><img src="assets/mira.jpg" width="100%" alt="Площадь Ленина в изометрии"></a>
