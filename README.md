@@ -2,6 +2,13 @@
 
 <table>
 <tr>
+<td colspan="2">
+<a href="https://wolfiejustfine.github.io/anapa-beauty/?view=drive&amp;person=3"><img src="assets/anapa-beauty.jpg" width="100%" alt="Anapa Beauty · Жёлтый кабриолет у Анапского маяка"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/anapa-beauty/?view=drive&amp;person=3">Anapa Beauty · За руль</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-beauty/">К маяку</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-beauty">anapa-beauty</a><br>
+Выезжайте с Крепостной в жёлтом кабриолете. Нажмите W для разгона и V, чтобы увидеть улицу с места водителя.</p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://wolfiejustfine.github.io/anapa-world/"><img src="assets/anapa.jpg" width="100%" alt="Маяк и набережная Высокого берега"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/anapa-world/">ANAPA WORLD</a></strong><br>
