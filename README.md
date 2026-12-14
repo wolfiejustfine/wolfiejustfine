@@ -80,6 +80,11 @@
 **[Открыть летопись](https://wolfiejustfine.github.io/nikolaevsk-sovet/)** · [nikolaevsk-sovet](https://github.com/wolfiejustfine/nikolaevsk-sovet)<br>
 История города и района с 1918 по 1991 год. Выберите год, изучите карту или проверьте себя в викторине.
 
+[![Советский Николаевск · Панорама города](assets/panorama.svg)](https://wolfiejustfine.github.io/soviet-nikolaevsk-panorama/)
+
+**[Открыть панораму](https://wolfiejustfine.github.io/soviet-nikolaevsk-panorama/)** · [Атлас](https://wolfiejustfine.github.io/soviet-nikolaevsk-panorama/atlas.html) · [Репозиторий](https://github.com/wolfiejustfine/soviet-nikolaevsk-panorama)<br>
+Выберите год, откройте карточку знакомого здания и проследите за движением транспорта по улицам Николаевска-на-Амуре.
+
 - **[Базовый код человека](https://github.com/wolfiejustfine/numero-bot)** · `numero-bot`<br>
   Прототип развлекательного чат-бота на Python.
 
