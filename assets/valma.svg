@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title">
+<title id="title">От Гайдая до Nirvana · Вальма, Анапа · Песенник на 14 песен</title>
+<defs>
+<clipPath id="frame"><rect width="1200" height="350" rx="20"/></clipPath>
+<linearGradient id="wood" x2="0.8" y2="1"><stop stop-color="#ffe2a2"/><stop offset=".6" stop-color="#f6af5d"/><stop offset="1" stop-color="#e86b45"/></linearGradient>
+<linearGradient id="back" x2="1" y2=".2"><stop stop-color="#181c1c"/><stop offset="1" stop-color="#203936"/></linearGradient>
+<path id="g" d="M-40-149C5-127 26-101 82-112C151-126 207-91 206-1C205 89 152 126 78 111C13 97-10 146-81 165C-190 195-252 123-252 0C-252-153-171-204-40-149Z"/>
+<path id="spark" d="M0-15Q2-2 12 0Q2 1 0 15Q-2 1-12 0Q-2-2 0-15Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="350" fill="url(#back)"/>
+<circle cx="934" cy="254" r="263" fill="none" stroke="#5d8476" stroke-width="1.5" stroke-dasharray="4 7"/>
+<circle cx="934" cy="254" r="235" fill="#264b43" stroke="#608e7e" stroke-width="2"/>
+<path d="M585 348l98-98 M598 348l98-98 M611 348l98-98 M624 348l98-98 M637 348l98-98 M650 348l98-98 M663 348l98-98 M676 348l98-98 M689 348l98-98 M702 348l98-98 M715 348l98-98 M728 348l98-98 M741 348l98-98 M754 348l98-98 M767 348l98-98 M780 348l98-98 M793 348l98-98 M806 348l98-98 M819 348l98-98 M832 348l98-98 M845 348l98-98 M858 348l98-98 M871 348l98-98 M884 348l98-98 M897 348l98-98 M910 348l98-98 M923 348l98-98 M936 348l98-98 M949 348l98-98 M962 348l98-98 M975 348l98-98 M988 348l98-98 M1001 348l98-98 M1014 348l98-98 M1027 348l98-98 M1040 348l98-98 M1053 348l98-98 M1066 348l98-98 M1079 348l98-98 M1092 348l98-98 M1105 348l98-98 M1118 348l98-98 M1131 348l98-98 M1144 348l98-98" stroke="#8bd0a7" stroke-width="2" opacity=".3"/>
+<path d="M634 136q19-15 24-46M650 145q29-13 40-45M672 151q18-6 28-18" fill="none" stroke="#e78347" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(898 218) rotate(-31)">
+<use href="#g" transform="translate(-8 15)" fill="#a6402c" stroke="#151e21" stroke-width="7"/>
+<use href="#g" fill="url(#wood)" stroke="#ffdda0" stroke-width="5"/>
+<use href="#g" fill="none" stroke="#973e25" stroke-width="2.6" transform="scale(.97 .963)"/>
+<path fill="#9f3924" d="M-67 88Q-66 58-38 62Q3 87 49 50Q64 39 85 39Q153 45 97 70C40 94 14 114-20 118Q-62 124-67 88"/>
+<circle r="71" fill="#642d25"/><circle r="66" fill="none" stroke="#ffe0a6" stroke-width="3"/><circle r="62" fill="none" stroke="#f59e52" stroke-width="3" stroke-dasharray="4 4"/><circle r="57" fill="#171d1d" stroke="#ffe99e" stroke-width="3"/>
+<path d="M-142-67Q-121-51-103-62V62Q-125 52-142 67Q-130 1-142-67" fill="#352321"/>
+<path d="M-111-44v88" stroke="#ffecc6" stroke-width="5"/>
+<path d="M72-24L556-18V18L72 24Z" fill="#2c2223" stroke="#141e20" stroke-width="4"/>
+<path d="M83 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M96.78 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M112.12 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M129.02 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M147.48 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M167.5 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M189.08 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M212.22 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M236.92000000000002 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M263.18 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M291 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M320.38 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M351.32 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M383.82 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M417.88 -22v44" stroke="#cd9664" stroke-width="2"/>
+<path d="M453.5 -22v44" stroke="#cd9664" stroke-width="2"/>
+<g fill="#f3d9a1"><circle cx="158" r="3.6"/><circle cx="228" r="3.6"/><circle cx="317" r="3.6"/></g>
+<path d="M-112 -15H540" stroke="#fff4cc" stroke-width="1.75"/><circle cx="-120" cy="-15" r="2.25" fill="#ffe2a9"/>
+<path d="M-112 -9H540" stroke="#fff4cc" stroke-width="1.58"/><circle cx="-120" cy="-9" r="2.25" fill="#ffe2a9"/>
+<path d="M-112 -3H540" stroke="#fff4cc" stroke-width="1.41"/><circle cx="-120" cy="-3" r="2.25" fill="#ffe2a9"/>
+<path d="M-112 3H540" stroke="#fff4cc" stroke-width="1.24"/><circle cx="-120" cy="3" r="2.25" fill="#ffe2a9"/>
+<path d="M-112 9H540" stroke="#fff4cc" stroke-width="1.0699999999999998"/><circle cx="-120" cy="9" r="2.25" fill="#ffe2a9"/>
+<path d="M-112 15H540" stroke="#fff4cc" stroke-width="0.8999999999999999"/><circle cx="-120" cy="15" r="2.25" fill="#ffe2a9"/>
+</g>
+<g fill="#ffda91"><use href="#spark" transform="translate(603 206) scale(1.35)"/><use href="#spark" x="786" y="44"/><use href="#spark" x="1134" y="229"/></g>
+<g fill="#92d7b5"><use href="#spark" x="687" y="272"/><use href="#spark" x="566" y="66"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="54" y="66" fill="#ffca82" font-weight="bold" letter-spacing="5" font-size="24">ВАЛЬМА · АНАПА · ГИТАРНИК</text>
+<text x="47" y="159" fill="#fff3db" font-size="96" font-weight="bold" letter-spacing="-4">От Гайдая</text>
+<text x="47" y="249" fill="#ffbe74" font-size="96" font-weight="bold" letter-spacing="-4">до Nirvana</text>
+<text x="53" y="310" fill="#f3e8ce" font-size="30">14 песен · Разные жанры. Одна гитара.</text>
+</g></g></svg>

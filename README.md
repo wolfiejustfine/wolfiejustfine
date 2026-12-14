@@ -16,6 +16,13 @@
 </td>
 </tr>
 <tr>
+<td colspan="2">
+<a href="https://wolfiejustfine.github.io/valma-guitar/"><img src="assets/valma.svg" width="100%" alt="От Гайдая до Nirvana · Гитарник в Вальме, Анапа"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/valma-guitar/">Открыть песенник</a></strong> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/valma-guitar">valma-guitar</a><br>
+14 песен с регулируемым размером текста. Работает и без интернета, если сохранить HTML-файл.</p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://wolfiejustfine.github.io/neurons-games/"><img src="assets/neurons.jpg" width="100%" alt="Игры Мозгополиса"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/neurons-games/">Нейроны</a></strong><br>
