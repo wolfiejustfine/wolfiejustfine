@@ -13,7 +13,7 @@
 <a href="https://wolfiejustfine.github.io/anapa-history/"><img src="https://raw.githubusercontent.com/wolfiejustfine/anapa-history/main/anapa-history-banner.jpg?v=1892-1991" width="100%" alt="Анапа сквозь время · 1892–1991. Маяк на Высоком берегу в лучах заката"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/anapa-history/">Анапа сквозь время · 1892–1991</a></strong><br>
 Выберите год на исторической 3D-карте и сравните город с архивными снимками.</p>
-<a href="https://wolfiejustfine.github.io/anapa-history/#view=launch.0">На катере в Джемете</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-history">Исходники</a>
+<a href="https://wolfiejustfine.github.io/anapa-history/?dzhemete=school">Прогулка по Джемете</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-history">Исходники</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://wolfiejustfine.github.io/vladikavkaz-mira/"><img src="assets/mira.jpg" width="100%" alt="Площадь Ленина в изометрии"></a>
