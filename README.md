@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/anapa-history/00-Museum.html"><img src="assets/gorgippia.jpg" width="100%" alt="Под улицами Анапы · Горгиппия. Разрез улицы Горького над склепом Геракла"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/anapa-history/00-Museum.html">Под улицами Анапы · Горгиппия</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-history/01-Start.html">Полная история</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-history/">3D-атлас</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-history">Исходники</a><br>
+Анапа, 1975 год. Загляните под улицу Горького, найдите роспись в склепе Геракла и узнайте, как её удалось сохранить.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/living-city/russia/atlas/"><img src="assets/living-cities.jpg" width="100%" alt="Живые города · Интерактивный 3D-атлас России. Золотой мост во Владивостоке на закате"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/living-city/russia/atlas/">Живые города</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/russia/living-city/kaliningrad/?lang=ru&amp;tour=pregolya&amp;stop=1">Калининград</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/russia/living-city/vladivostok/?lang=ru&amp;tour=bridges&amp;stop=1">Владивосток</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-city/tree/gh-pages/russia">Репозиторий</a><br>
 Восемь городов России в 3D. Пролетите над Золотым мостом, прокатитесь на яхте по Геленджикской бухте или на речном трамвае по Амуру.</p>
