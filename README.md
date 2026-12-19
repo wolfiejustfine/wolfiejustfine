@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/living-city/russia/atlas/"><img src="assets/living-cities.jpg" width="100%" alt="Живые города · Интерактивный 3D-атлас России. Золотой мост во Владивостоке на закате"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/living-city/russia/atlas/">Живые города</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/russia/living-city/kaliningrad/?lang=ru&amp;tour=pregolya&amp;stop=1">Калининград</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/russia/living-city/vladivostok/?lang=ru&amp;tour=bridges&amp;stop=1">Владивосток</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-city/tree/gh-pages/russia">Репозиторий</a><br>
+Восемь городов России в 3D. Пролетите над Золотым мостом, прокатитесь на яхте по Геленджикской бухте или на речном трамвае по Амуру.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/anapa-beauty/"><img src="assets/anapa-krasivo.jpg" width="100%" alt="Анапа. Красиво · «Москвич-412» у Анапского маяка"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/anapa-beauty/">Анапа. Красиво</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-beauty/?view=demo">Обзорный тур</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-beauty/?view=drive&amp;person=3">За руль</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-beauty">Исходники</a><br>
 Прогуляйтесь от маяка вдоль моря или прокатитесь по Крепостной на винтажном «Москвиче-412». Нажмите W для разгона и V для смены вида.</p>
