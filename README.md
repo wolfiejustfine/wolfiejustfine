@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/vechny-zov/"><img src="assets/vechny-zov.jpg" width="100%" alt="Вечный зов — интерактивный музей телефильма. Михайловка, 1906–1961"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/">Вечный зов</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
+Проследите судьбы трёх братьев Савельевых, пройдите по местам съёмок и посмотрите, как менялась Михайловка с 1906 по 1961 год.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/anapa-history/00-Museum.html"><img src="assets/gorgippia.jpg" width="100%" alt="Под улицами Анапы · Горгиппия. Разрез улицы Горького над склепом Геракла"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/anapa-history/00-Museum.html">Под улицами Анапы · Горгиппия</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-history/01-Start.html">Полная история</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/anapa-history/">3D-атлас</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/anapa-history">Исходники</a><br>
 Анапа, 1975 год. Загляните под улицу Горького, найдите роспись в склепе Геракла и узнайте, как её удалось сохранить.</p>
