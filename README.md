@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/sanki/"><img src="https://raw.githubusercontent.com/wolfiejustfine/sanki/main/banner.jpg" width="100%" alt="Санки • За гаражами. Зима 1995 года, поворот у гаражей"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/sanki/">Санки • За гаражами</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/sanki/">Играть на ПК</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/sanki#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/sanki">Репозиторий</a><br>
+Зима 1995 года. Разбегитесь, запрыгните на санки и пройдите 425 метров дворами без единого касания. W — старт, A и D — повороты, пробел — тормоз.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/vechny-zov/"><img src="assets/vechny-zov.jpg" width="100%" alt="Вечный зов — интерактивный музей телефильма. Михайловка, 1906–1961"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/">Вечный зов</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
 Проследите судьбы трёх братьев Савельевых, пройдите по местам съёмок и посмотрите, как менялась Михайловка с 1906 по 1961 год.</p>
