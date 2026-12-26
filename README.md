@@ -10,9 +10,9 @@
 </tr>
 <tr>
 <td colspan="2">
-<a href="https://wolfiejustfine.github.io/vechny-zov/"><img src="assets/vechny-zov.jpg" width="100%" alt="Вечный зов — интерактивный музей телефильма. Михайловка, 1906–1961"></a>
-<p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/">Вечный зов</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
-Проследите судьбы трёх братьев Савельевых, пройдите по местам съёмок и посмотрите, как менялась Михайловка с 1906 по 1961 год.</p>
+<a href="https://wolfiejustfine.github.io/vechny-zov/"><img src="assets/vechny-zov.jpg" width="100%" alt="Вечный зов · Интерактивный музей 10.2. Михайловка, 1906–1961. Открыть музей"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/">Вечный зов</a></strong> · 10.2 &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#archive">Статьи</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#videos">Видеотека СТкЗ</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
+Проследите судьбы братьев Савельевых, загляните в архив съёмок и пройдите по Михайловке. В видеотеке «Сквозь тернии к Звёздам» — пять частей разбора и шесть портретов героев.</p>
 </td>
 </tr>
 <tr>
