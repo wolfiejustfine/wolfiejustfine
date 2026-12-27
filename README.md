@@ -10,9 +10,9 @@
 </tr>
 <tr>
 <td colspan="2">
-<a href="https://wolfiejustfine.github.io/vechny-zov/"><img src="assets/vechny-zov.jpg" width="100%" alt="Вечный зов · Интерактивный музей 10.9. Михайловка, 1906–1961. Открыть музей"></a>
-<p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/">Вечный зов</a></strong> · 10.9 &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#archive">Статьи</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/#videos">Видеотека СТкЗ</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
-Проследите судьбы братьев Савельевых, загляните в архив съёмок и пройдите по Михайловке. В видеотеке «Сквозь тернии к Звёздам» — пять частей разбора и шесть портретов героев.</p>
+<a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0"><img src="assets/vechny-zov.jpg?v=12.0" width="100%" alt="Вечный зов · Интерактивный музей 12.0. Братья Савельевы и Михайловка, 1906–1961. Иллюстрация. Открыть музей"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0">Вечный зов</a></strong> · 12.0 &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#series">19 серий</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#V01">Михайловка в 3D</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#visual">Энциклопедия</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#archive">Статьи</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#analysis">Вопросы к фильму</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/vechny-zov/?v=12.0#videos">Видеотека СТкЗ</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/vechny-zov">Исходники</a><br>
+Выберите последнюю просмотренную серию, чтобы не узнать развязку раньше времени. Проследите судьбы трёх братьев по семейному древу, сравните сцены и загляните во двор Савельевых в 3D. В видеотеке — 11 разборов канала «Сквозь тернии к Звёздам» с переходами к нужной минуте.</p>
 </td>
 </tr>
 <tr>
