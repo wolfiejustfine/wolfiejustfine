@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td colspan="2">
-<a href="https://wolfiejustfine.github.io/living-hotel-anapa/"><img src="assets/living-hotel-anapa.jpg" width="100%" alt="Живой отель · Анапа. Из двора в номер. Открыть интерактивную 3D-миниатюру отеля с бассейном"></a>
+<a href="https://wolfiejustfine.github.io/living-hotel-anapa/"><img src="assets/living-hotel-anapa.jpg?v=2" width="100%" alt="Живой отель · Анапа. Из двора в номер. Открыть интерактивную 3D-миниатюру отеля с бассейном"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Живой отель · Анапа</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Открыть в 3D</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa">Репозиторий</a><br>
 Коснитесь окна на галерее, войдите в полулюкс и раздвиньте жалюзи. Узнаете бассейн с высоты комнаты? В семейном люксе пройдите из гостиной в отдельную спальню. Планировки восстановлены по фотографиям.</p>
 </td>
