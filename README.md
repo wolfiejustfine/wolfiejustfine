@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8"><img src="https://raw.githubusercontent.com/wolfiejustfine/gorgippia-3d/main/gorgippia-3d-118.jpg" width="100%" alt="Горгиппия. Город под Анапой · Открыть интерактивный макет музея при студийном свете"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8">Горгиппия · Город под Анапой</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8">Открыть 3D-музей</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d">Репозиторий</a><br>
+Поверните макет и сдвиньте ползунок времени, чтобы увидеть античный квартал на месте современного раскопа. Загляните в мастерскую гончара и рассмотрите амфору в музейном зале. Художественная реконструкция.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/"><img src="assets/gorgippia-cubic-worlds.jpg" width="100%" alt="Горгиппия · Музей в миниатюре. Ворота, здание музея и раскоп в Анапе. Открыть 3D-сцену"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/">Горгиппия · Музей в миниатюре</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/">Открыть в 3D</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d/tree/main/cubic-worlds">Исходник</a><br>
 Рассмотрите ворота, раскоп и лапидарий с пяти ракурсов. Включите плавный облёт или сдвиньте разделитель, чтобы сравнить WebGL с рендером в Blender Cycles.</p>
