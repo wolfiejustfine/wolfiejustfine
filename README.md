@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/living-hotel-anapa/"><img src="assets/living-hotel-anapa.jpg" width="100%" alt="Живой отель · Анапа. Из двора в номер. Открыть интерактивную 3D-миниатюру отеля с бассейном"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Живой отель · Анапа</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Открыть в 3D</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa">Репозиторий</a><br>
+Коснитесь окна на галерее, войдите в полулюкс и раздвиньте жалюзи. Узнаете бассейн с высоты комнаты? В семейном люксе пройдите из гостиной в отдельную спальню. Планировки восстановлены по фотографиям.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9"><img src="https://raw.githubusercontent.com/wolfiejustfine/gorgippia-3d/main/gorgippia-3d-119.jpg" width="100%" alt="Горгиппия. Город под Анапой · Открыть интерактивный макет музея при студийном свете"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9">Горгиппия · Город под Анапой</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9">Открыть 3D-музей</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d">Репозиторий</a><br>
 Поверните макет и сдвиньте ползунок времени, чтобы увидеть античный квартал на месте современного раскопа. Загляните в мастерскую гончара и рассмотрите амфору в музейном зале. Художественная реконструкция.</p>
