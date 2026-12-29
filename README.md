@@ -3,8 +3,8 @@
 <table>
 <tr>
 <td colspan="2">
-<a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8"><img src="https://raw.githubusercontent.com/wolfiejustfine/gorgippia-3d/main/gorgippia-3d-118.jpg" width="100%" alt="Горгиппия. Город под Анапой · Открыть интерактивный макет музея при студийном свете"></a>
-<p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8">Горгиппия · Город под Анапой</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.8">Открыть 3D-музей</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d">Репозиторий</a><br>
+<a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9"><img src="https://raw.githubusercontent.com/wolfiejustfine/gorgippia-3d/main/gorgippia-3d-119.jpg" width="100%" alt="Горгиппия. Город под Анапой · Открыть интерактивный макет музея при студийном свете"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9">Горгиппия · Город под Анапой</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/?v=1.1.9">Открыть 3D-музей</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d">Репозиторий</a><br>
 Поверните макет и сдвиньте ползунок времени, чтобы увидеть античный квартал на месте современного раскопа. Загляните в мастерскую гончара и рассмотрите амфору в музейном зале. Художественная реконструкция.</p>
 </td>
 </tr>
