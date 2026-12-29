@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/"><img src="assets/gorgippia-cubic-worlds.jpg" width="100%" alt="Горгиппия · Музей в миниатюре. Ворота, здание музея и раскоп в Анапе. Открыть 3D-сцену"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/">Горгиппия · Музей в миниатюре</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/gorgippia-3d/cubic-worlds/">Открыть в 3D</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/gorgippia-3d/tree/main/cubic-worlds">Исходник</a><br>
+Рассмотрите ворота, раскоп и лапидарий с пяти ракурсов. Включите плавный облёт или сдвиньте разделитель, чтобы сравнить WebGL с рендером в Blender Cycles.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/sanki/"><img src="https://raw.githubusercontent.com/wolfiejustfine/sanki/main/banner.jpg" width="100%" alt="Санки • За гаражами. Зима 1995 года, поворот у гаражей"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/sanki/">Санки • За гаражами</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/sanki/">Играть на ПК</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/sanki#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/sanki">Репозиторий</a><br>
 Зима 1995 года. Разбегитесь, запрыгните на санки и пройдите 425 метров дворами без единого касания. W — старт, A и D — повороты, пробел — тормоз.</p>
