@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/"><img src="assets/black-sea-satellite-2026.jpg" width="100%" alt="Экомонитор Чёрного моря · Открыть спутниковую карту наблюдений"></a>
+<p><strong><a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/">Экомонитор Чёрного моря</a></strong> &nbsp;·&nbsp; <a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/">Открыть карту</a> &nbsp;·&nbsp; <a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/#sat=anapa?tab=sources">Источники и методика</a><br>
+Выберите место и дату, чтобы посмотреть радарный снимок с контуром пятна и без него. На карте 31 участок побережья за 16–30 декабря 2026 года. Радар не определяет состав пятен.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/living-hotel-anapa/"><img src="assets/living-hotel-anapa.jpg?v=2" width="100%" alt="Живой отель · Анапа. Из двора в номер. Открыть интерактивную 3D-миниатюру отеля с бассейном"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Живой отель · Анапа</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-hotel-anapa/">Открыть в 3D</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa#управление">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-hotel-anapa">Репозиторий</a><br>
 Коснитесь окна на галерее, войдите в полулюкс и раздвиньте жалюзи. Узнаете бассейн с высоты комнаты? В семейном люксе пройдите из гостиной в отдельную спальню. Планировки восстановлены по фотографиям.</p>
