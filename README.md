@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/living-city/kuban/?lang=ru&amp;view=map"><img src="assets/kuban-410.jpg" width="100%" alt="Живая Кубань · Открыть карту Краснодарского края. 46 локаций в 3D и 424 остановки экскурсий"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/living-city/kuban/?lang=ru&amp;view=map">Живая Кубань</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/kuban/?lang=ru&amp;view=map">Открыть карту края</a> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/living-city/kuban/?lang=ru&amp;view=cards">Все локации</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/living-city/tree/gh-pages/kuban">Репозиторий</a><br>
+От Тамани до Красной Поляны — 46 мест в 3D. Выберите точку на карте, загляните на улицы города или начните экскурсию с любой из 424 остановок. Доступны русский и английский языки.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://wolfiejustfine.github.io/tonalnost/"><img src="https://raw.githubusercontent.com/wolfiejustfine/tonalnost/main/banner.svg" width="100%" alt="Тональность · Открыть гитарный песенник. Смена тональности из Am в Gm на два полутона вниз"></a>
 <p><strong><a href="https://wolfiejustfine.github.io/tonalnost/">Тональность</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/tonalnost/">Открыть песенник</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/tonalnost#установка-на-iphone">Установить на iPhone</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/tonalnost">Репозиторий</a><br>
 Подберите тональность под свой голос, нажмите на аккорд, чтобы увидеть аппликатуру, и включите автопрокрутку. Песенник запомнит ваш выбор и будет работать без интернета.</p>
