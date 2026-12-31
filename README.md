@@ -3,6 +3,13 @@
 <table>
 <tr>
 <td colspan="2">
+<a href="https://wolfiejustfine.github.io/tonalnost/"><img src="https://raw.githubusercontent.com/wolfiejustfine/tonalnost/main/banner.svg" width="100%" alt="Тональность · Открыть гитарный песенник. Смена тональности из Am в Gm на два полутона вниз"></a>
+<p><strong><a href="https://wolfiejustfine.github.io/tonalnost/">Тональность</a></strong> &nbsp;·&nbsp; <a href="https://wolfiejustfine.github.io/tonalnost/">Открыть песенник</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/tonalnost#установка-на-iphone">Установить на iPhone</a> &nbsp;·&nbsp; <a href="https://github.com/wolfiejustfine/tonalnost">Репозиторий</a><br>
+Подберите тональность под свой голос, нажмите на аккорд, чтобы увидеть аппликатуру, и включите автопрокрутку. Песенник запомнит ваш выбор и будет работать без интернета.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/"><img src="assets/black-sea-satellite-2026.jpg" width="100%" alt="Экомонитор Чёрного моря · Открыть спутниковую карту наблюдений"></a>
 <p><strong><a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/">Экомонитор Чёрного моря</a></strong> &nbsp;·&nbsp; <a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/">Открыть карту</a> &nbsp;·&nbsp; <a href="https://black-sea-ecomonitor.springymink16.chatgpt.site/#sat=anapa?tab=sources">Источники и методика</a><br>
 Выберите место и дату, чтобы посмотреть радарный снимок с контуром пятна и без него. На карте 31 участок побережья за 16–30 декабря 2026 года. Радар не определяет состав пятен.</p>
